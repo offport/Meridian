@@ -1,6 +1,6 @@
 # Meridian
 
-**Live → https://offport.github.io/meridian/**
+**Live → https://offport.github.io/Meridian/**
 
 A minimal world clock — tell the time across zones at a glance.
 
